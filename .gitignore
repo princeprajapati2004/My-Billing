@@ -1,0 +1,55 @@
+# Dependencies (regenerate with `composer install` / `npm install`)
+/vendor
+/node_modules
+
+# Environment files - never commit real credentials/secrets
+.env
+.env.backup
+.env.production.bak
+.env.*.local
+
+# IDE / editor / OS
+/.idea
+/.vscode
+/.vagrant
+.DS_Store
+Thumbs.db
+
+# Homestead
+Homestead.json
+Homestead.yaml
+
+# Build / test logs
+npm-debug.log
+yarn-error.log
+.phpunit.result.cache
+
+# Laravel runtime & cache (auto-regenerated; may contain real session/log data)
+/public/hot
+/public/storage
+/storage/*.key
+/storage/app/*
+!/storage/app/public
+!/storage/app/.gitignore
+/storage/app/public/*
+!/storage/app/public/.gitignore
+/storage/framework/cache/*
+!/storage/framework/cache/.gitignore
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+/storage/framework/testing/*
+!/storage/framework/testing/.gitignore
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+/storage/logs/*
+!/storage/logs/.gitignore
+/storage/debugbar/*
+!/storage/debugbar/.gitignore
+
+# User/business-uploaded content - never commit real client files (logos, documents, invoices, images)
+/public/uploads/*
+!/public/uploads/index.html
+
+# Generated API docs (regenerate with `php artisan scribe:generate`)
+.scribe
+/public/docs
